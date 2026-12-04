@@ -1,8 +1,9 @@
-#include <iostream>
-#include <string>
-#include <vector>
-#include <ctime>
-using namespace std;
+#include <iostream>  // Enables console input and output (using cin and cout)
+#include <string>    // Allows creating and manipulating text with the string data type
+#include <vector>    // Provides dynamic arrays (vectors) that can grow or shrink in size
+#include <ctime>     // Gives access to system time functions (often used to seed random numbers)
+using namespace std; // Allows using standard library features without typing "std::" before them
+
 
 enum Genre { fiction, nonfiction, periodical, biography, children };
 
@@ -193,7 +194,7 @@ public:
     }
 };
 
-// ---------------- MAIN ----------------
+// ---------------- MAIN ----------------0
 int main() {
     Library library;
 
